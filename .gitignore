@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+
+# Variabili d'ambiente e segreti
+.env
+.env.*
+!.env.example
+
+# Build e pacchetti
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test e coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checker e linter
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Log
+*.log
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
